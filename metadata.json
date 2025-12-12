@@ -1,0 +1,9 @@
+{
+  "name": "Rakshak - Your Guardian",
+  "description": "A comprehensive personal safety application for the Indian context, featuring real-time location sharing, emergency broadcasting, and nearby helper networks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
